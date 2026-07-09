@@ -85,21 +85,35 @@ public void AddLog(string content);
 
 שדות ו properties:
 
-private List<IPaymentable> _paymentTerminals;
+(private List<IPaymentable> _paymentTerminals;)
 
 private ILogger _logger;
 
-private List<Vehicle> _vehicles;
+(private List<Vehicle> _vehicles;)
 
-private int _orderNumbers;
+private List<int> _orderNumbers;
 
 מתודות:
 
 public ParkingLotManager(IPaymentable paymentTerminal, ILogger logger)
 
-public void AddPaymentTerminal(IPaymentable paymentTerminal)
+(public void AddPaymentTerminal(IPaymentable paymentTerminal))
 
+public void ShowMenu()
 
+public void addVehicleToRepository()
+
+public void VehicleEntry(Vehicle vehicle)
+
+public void ReserveParkingSpace()
+
+public void RemoveVehicle()
+
+### Program
+
+מתודות:
+
+static void Main()
 
 ## ממשקים
 
