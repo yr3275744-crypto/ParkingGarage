@@ -39,7 +39,7 @@ public Car(int id) : base(id)
 
 public override int CalculateParkingPrice()
 
-public int (order)
+public void order(int orderNumber)
 
 ### DisabledVehicle : Vehicle, IOrderable
 
@@ -53,7 +53,7 @@ public DisabledVehicle(int id) : base(id)
 
 public override int CalculateParkingPrice()
 
-public int (order)
+public void order(int orderNumber)
 
 ### Motorcycle : Vehicle
 
@@ -129,4 +129,4 @@ ILogger { public void AddLog(string content); }
 
 IPaymentable { public void Pay(); }
 
-IOrderable { public int Order(); }
+IOrderable { public void order(int orderNumber); }

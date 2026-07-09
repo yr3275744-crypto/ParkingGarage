@@ -1,4 +1,5 @@
-﻿using ParkingGarage.interfaces;
+﻿using ParkingGarage.exceptions;
+using ParkingGarage.interfaces;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -15,6 +16,19 @@ class Car : Vehicle, IOrderable
     public override int CalculateParkingPrice()
     {
         double hours = (ExitTime - EntryTime).TotalHours;
-        double minut = 
+        if (hours < 0)
+        {
+            throw new NegativeHoursNumbers("Negative number of hours");
+        }
+        int intHours = (int)hours;
+        if (hours > intHours)
+        {
+            intHours++;
+        }
+        return intHours * 15;
+    }
+    public void order(int orderNumber)
+    {
+        OrderNumber = orderNumber;
     }
 }

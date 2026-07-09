@@ -8,4 +8,4 @@ interface ILogger { public void AddLog(string content); }
 
 interface IPaymentable { public void Pay(); }
 
-interface IOrderable { public int Order(); }
+interface IOrderable { public void order(int orderNumber); }
