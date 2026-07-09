@@ -25,6 +25,8 @@ public void Enter()
 
 public void exit()
 
+public abstract int CalculateParkingPrice()
+
 ### Car : Vehicle, IOrderable
 
 שדות ו properties:
@@ -34,6 +36,8 @@ public int OrderNumber { get; set; }
 מתודות:
 
 public Car(int id) : base(id)
+
+public override int CalculateParkingPrice()
 
 public int (order)
 
@@ -47,6 +51,8 @@ public int OrderNumber { get; set; }
 
 public DisabledVehicle(int id) : base(id)
 
+public override int CalculateParkingPrice()
+
 public int (order)
 
 ### Motorcycle : Vehicle
@@ -54,6 +60,8 @@ public int (order)
 מתודות:
 
 public Motorcycle(int id) : base(id)
+
+public override int CalculateParkingPrice()
 
 ### CashTerminal : IPaymentable
 
@@ -119,6 +127,6 @@ static void Main()
 
 ILogger { public void AddLog(string content); }
 
-IPaymentable { public void pay(); }
+IPaymentable { public void Pay(); }
 
-IOrderable { public int order(); }
+IOrderable { public int Order(); }
