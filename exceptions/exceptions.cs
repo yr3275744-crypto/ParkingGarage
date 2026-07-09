@@ -11,4 +11,25 @@ namespace ParkingGarage.exceptions
 
         }
     }
+    class InCorrectVehicleType : Exception
+    {
+        public InCorrectVehicleType(string message) : base(message)
+        {
+
+        }
+    }
+    class InvalidIntChoice : Exception
+    {
+        public InvalidIntChoice(string message) : base(message)
+        {
+
+        }
+    }
+    class IOrderableExcepyion : Exception
+    {
+        public IOrderableExcepyion(string message) : base(message)
+        {
+
+        }
+    }
 }

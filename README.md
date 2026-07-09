@@ -93,6 +93,10 @@ public void AddLog(string content);
 
 שדות ו properties:
 
+private int NextId;
+
+private int NextOrderNumber;
+
 (private List<IPaymentable> _paymentTerminals;)
 
 private ILogger _logger;
@@ -101,15 +105,15 @@ private ILogger _logger;
 
 private List<int> _orderNumbers;
 
+List<IOrderable> orderables = new List<IOrderable>();
+
 מתודות:
 
 public ParkingLotManager(IPaymentable paymentTerminal, ILogger logger)
 
 (public void AddPaymentTerminal(IPaymentable paymentTerminal))
 
-public void ShowMenu()
-
-public void addVehicleToRepository()
+public Vehicle CreateVehicle()
 
 public void VehicleEntry(Vehicle vehicle)
 
@@ -120,6 +124,12 @@ public void RemoveVehicle()
 ### Program
 
 מתודות:
+
+static void ShowMenu()
+
+static int GetIntChoice()
+
+static void PlayChoiceAction()
 
 static void Main()
 
