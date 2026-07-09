@@ -20,7 +20,7 @@ class Program
     static int GetIntChoice(int min, int max)
     {
         string? choice = Console.ReadLine();
-        if (int.TryParse(choice, out int intChoice) && intChoice > min && intChoice < max)
+        if (int.TryParse(choice, out int intChoice))
         {
             return intChoice;
         }
